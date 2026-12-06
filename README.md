@@ -6,7 +6,7 @@ Supplementary material for:
 
 ## Contents
 
-- [`AAAI27_NATS_BELIEF_SUPPL.pdf`](AAAI27_NATS_BELIEF_SUPPL.pdf): full proofs of the paper's results, restated with the paper's numbering. Its sections are:
+- [`full proofs`](suppl.pdf) of the paper's results, restated with the paper's numbering. Its sections are:
   - A. Preliminaries
   - B. Gate Evaluation and the Induced MDP
   - C. Memoryless Pure Strategies
