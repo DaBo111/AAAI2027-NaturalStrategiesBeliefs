@@ -2,7 +2,7 @@
 
 Supplementary material for:
 
-> T.-H.-D. Nguyen, C. Mu, and V. Malvone. **Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs.** In *Proceedings of the 41st AAAI Conference on Artificial Intelligence* (AAAI-27), 2027. To appear.
+> T.H.D. Nguyen, C. Mu, and V. Malvone. **Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs.** In *Proceedings of the 41st AAAI Conference on Artificial Intelligence* (AAAI-27), 2027. To appear.
 
 ## Contents
 
@@ -24,13 +24,5 @@ Agents that cooperate under uncertainty must reason about two things at once: a 
 The paper studies four classes of strategies, memoryless or with recall and pure or behavioural, and gives a model checking procedure for each. It settles the complexity for pure strategies and improves the upper bounds for behavioural ones. The framework strictly generalises both NatATL with imperfect information and probabilistic natural strategy logic.
 
 ## Citation
+AVAILABLE AFTER PUBLICATION
 
-```bibtex
-@inproceedings{nguyen2027model,
-  author    = {Nguyen, Tien-Hoang-Dat and Mu, Chunyan and Malvone, Vadim},
-  title     = {Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs},
-  booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
-  year      = {2027},
-  note      = {To appear}
-}
-```
