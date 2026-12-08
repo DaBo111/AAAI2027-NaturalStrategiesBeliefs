@@ -2,7 +2,7 @@
 
 Supplementary material for:
 
-> T.H.D. Nguyen, C. Mu, and V. Malvone. **Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs.** In *Proceedings of the 41st AAAI Conference on Artificial Intelligence* (AAAI-27), 2027. To appear.
+>  V. Malvone, C. Mu, and T.H.D. Nguyen. **Model Checking Natural Strategies with Stochastic Transitions and Asymmetric Beliefs.** In *Proceedings of the 41st AAAI Conference on Artificial Intelligence* (AAAI-27), 2027. To appear.
 
 ## Contents
 
